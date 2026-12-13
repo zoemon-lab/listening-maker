@@ -1,0 +1,27 @@
+{
+  "name": "リスニングメーカー｜英語リスニングづくり",
+  "short_name": "リスニングメーカー",
+  "description": "「A: … / B: …」の形で対話や英文を書き、質問と選択肢を入れるだけ。端末の音声で、話し手ごとに声と高さを変えて読み上げ、日本語の放送（「これから英語のリスニングテストを行います」など）、チャイム、2回読み、解答時間の間もすべて自動で",
+  "id": "/listening-maker/",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6f8",
+  "theme_color": "#7c3aed",
+  "lang": "ja",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
